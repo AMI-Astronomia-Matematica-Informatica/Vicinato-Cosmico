@@ -10,7 +10,7 @@ Analizzando la dinamica orbitale lungo un intero periodo sinodico Urano–Nettun
 
 Aggiornamenti
 
-28/11/2026: Articolo Divulgativo - Inserimento Tavole: Periodo Sinodico, Configurazione Pianeti Interni 
+29/11/2026: Articolo Divulgativo - Inserimento Tavole: Periodo Sinodico, Configurazione Pianeti Interni 
 
 ---
 
