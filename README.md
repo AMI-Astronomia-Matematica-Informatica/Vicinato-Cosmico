@@ -4,16 +4,17 @@ Analisi geometrica e temporale delle distanze nel Sistema Solare
 Laboratorio digitale **AMI** (*Astronomia, Matematica, Informatica*) — a cura di **Massimiliano Santini**.
 
 ---
+**Panoramica**
 
-## Panoramica
 Analizzando la dinamica orbitale lungo un intero periodo sinodico Urano–Nettuno (**171 anni**, 62.607 giorni), si dimostra come **Mercurio** sia in media il pianeta più vicino non solo alla Terra, ma a ciascuno degli altri pianeti del Sistema Solare.
 
-Aggiornamenti
-
-29/11/2026: Articolo Divulgativo - Inserimento Tavole: Periodo Sinodico, Configurazione Pianeti Interni 
-30/11/2026: Articolo Divulgativo - Correzione: Tavola Figura 2b
 ---
+**Aggiornamenti:**
 
+29/11/2026: Articolo Divulgativo - Inserimento Tavole: Periodo Sinodico, Configurazione Pianeti Interni.<br>
+30/11/2026: Articolo Divulgativo - Correzione: Tavola Figura 2b.
+
+---
 ## Documentazione (PDF)
 Tutti i documenti sono impaginati in $\LaTeX$ e consultabili nella cartella [`/pdf`](./pdf):
 
